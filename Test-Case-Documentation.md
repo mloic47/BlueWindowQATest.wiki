@@ -1,5 +1,5 @@
 Test Case 1: Verify successful creation of a user profile
-| Test Step                          | Test Data/Steps                                       | Expected Result                                                          |
+| Test Step                          | Test Data                                    | Expected Result                                                          |
 |------------------------------------|-------------------------------------------------------|--------------------------------------------------------------------------|
 | Enter First Name                  | First Name: John                                      | First Name field is populated with "John".                               |
 | Enter Last Name                   | Last Name: Smith                                      | Last Name field is populated with "Smith".                                |
